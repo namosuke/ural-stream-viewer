@@ -3,17 +3,17 @@ import VolumeOffRoundedIcon from "@mui/icons-material/VolumeOffRounded";
 
 type LivePlayerProps = {
   videoSrc: string | undefined;
-  videoRef: RefObject<HTMLVideoElement>;
+  videoRef: RefObject<HTMLVideoElement | null>;
 };
 
-export const LivePlayer = (props: LivePlayerProps) => {
+export const LivePlayer = ({ videoSrc, videoRef }: LivePlayerProps) => {
   const [isMuted, setIsMuted] = useState(true);
 
   return (
     <div className="sticky top-0 z-20 bg-black">
       <video
-        src={props.videoSrc}
-        ref={props.videoRef}
+        src={videoSrc}
+        ref={videoRef}
         autoPlay
         muted={isMuted}
         playsInline

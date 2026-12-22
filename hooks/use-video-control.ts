@@ -11,10 +11,10 @@ export type Publish = {
 /** 動画配信情報制御 */
 export const useVideoControl = (
   publish: Publish | undefined,
-  videoRef: RefObject<HTMLVideoElement>,
+  videoRef: RefObject<HTMLVideoElement | null>,
   setVideoSrc: (value: string | undefined) => void
 ) => {
-  const hls = useRef<Hls>();
+  const hls = useRef<Hls | null>(null);
 
   useEffect(() => {
     (async () => {

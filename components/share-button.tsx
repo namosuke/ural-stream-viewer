@@ -4,7 +4,7 @@ import IosShareIcon from "@mui/icons-material/IosShare";
 export const ShareButton = ({
   videoRef,
 }: {
-  videoRef: RefObject<HTMLVideoElement>;
+  videoRef: RefObject<HTMLVideoElement | null>;
 }) => {
   return (
     <button

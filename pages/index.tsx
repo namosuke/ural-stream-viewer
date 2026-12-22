@@ -288,7 +288,7 @@ const Home = () => {
                       {chat.createdAt?.toLocaleString()}
                     </span>
                   </div>
-                  <div className="break-words">{chat.text}</div>
+                  <div className="wrap-break-word">{chat.text}</div>
                 </div>
               </div>
             ))}
