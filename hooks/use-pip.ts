@@ -5,7 +5,7 @@ interface HTMLVideoElementWithPip extends HTMLVideoElement {
 }
 
 export const usePip = (
-  videoRef: RefObject<HTMLVideoElement>,
+  videoRef: RefObject<HTMLVideoElement | null>,
   setIsPipActive: (value: boolean) => void,
   videoSrc: string | undefined
 ) => {
